@@ -49,5 +49,5 @@ client.player = new Player(client, {
     loadEvents(client);
     loadInteractions(client);
 
-    await client.login(process.env.TOKEN);
+    await client.login(process.env.DISCORD_TOKEN);
 })();
